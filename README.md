@@ -20,6 +20,6 @@ Here are some ideas to get you started:
 | Project | Contribution | Link | Status |
 |---|---|---|---|
 | [Dynamo KVCR](https://github.com/ai-dynamo/kvcr) | docs: run the integration environment check with python -P | [PR #164](https://github.com/ai-dynamo/kvcr/pull/164) | Merged |
-| [Mooncake](https://github.com/kvcache-ai/Mooncake) | Authored an RFC proposing GPUDirect Storage reads for shared DFS replicas, loading KV cache data directly into GPU memory without staging it in host memory. | [RFC #5416](https://github.com/kvcache-ai/Mooncake/issues/5416) | Proposed |
+| [Mooncake](https://github.com/kvcache-ai/Mooncake) | [RFC]: [Store] GPUDirect Storage reads for shared DFS replicas | [RFC #5416](https://github.com/kvcache-ai/Mooncake/issues/5416) | Proposed |
 
 [View all merged pull requests](https://github.com/search?q=author%3Aseokzoo+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aseokzoo&type=pullrequests)
